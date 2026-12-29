@@ -1,0 +1,38 @@
+{
+  "name": "ExDia — 鉄道ダイヤ・車両運用 統合システム",
+  "short_name": "ExDia",
+  "description": "時刻表・列車ダイヤ・箱ダイヤ（車両運用図）をリアルタイムに双方向同期する鉄道ダイヤ・車両運用 統合システム",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#2C6266",
+  "background_color": "#FFFFFF",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./exdia-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
